@@ -15,6 +15,7 @@ ext {
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:$versions.coroutines"
+    testImplementation "junit:junit:$versions.junit"
 }
 
 tasks.register('kotlinSources', Jar) {
